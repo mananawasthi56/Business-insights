@@ -1,0 +1,91 @@
+order_id,order_date,region,category,sales,profit,units
+1,2024-02-13,West,Furniture,1904.54,-113.76,6
+2,2024-03-02,South,Electronics,1947.55,785.98,5
+3,2024-01-02,South,Furniture,840.39,759.09,9
+4,2024-01-02,North,Office Supplies,1387.93,556.42,9
+5,2024-02-03,East,Furniture,1478.33,379.37,1
+6,2024-03-11,South,Office Supplies,1720.13,480.01,1
+7,2024-01-09,East,Electronics,1941.87,642.9,2
+8,2024-03-03,North,Furniture,697.01,724.97,6
+9,2024-02-02,West,Office Supplies,1426.53,159.97,3
+10,2024-01-07,North,Furniture,1090.01,532.08,6
+11,2024-01-20,East,Electronics,257.6,100.61,1
+12,2024-03-08,West,Furniture,1449.7,92.53,5
+13,2024-02-12,East,Electronics,1067.0,336.75,6
+14,2024-02-23,West,Electronics,1265.69,-125.75,6
+15,2024-03-13,South,Electronics,352.64,-55.9,3
+16,2024-03-10,West,Office Supplies,1357.44,386.51,4
+17,2024-01-12,West,Office Supplies,1823.04,798.84,4
+18,2024-03-13,East,Electronics,506.21,-199.46,5
+19,2024-03-12,North,Office Supplies,480.91,313.38,5
+20,2024-03-11,South,Furniture,1746.78,324.92,9
+21,2024-03-11,West,Furniture,1181.17,732.82,4
+22,2024-03-10,East,Electronics,217.39,545.48,9
+23,2024-03-11,West,Electronics,1744.62,194.89,1
+24,2024-01-02,North,Electronics,272.81,126.42,8
+25,2024-01-17,West,Electronics,1988.17,671.44,6
+26,2024-01-23,East,Electronics,1377.37,-34.2,4
+27,2024-03-15,East,Electronics,544.45,228.38,4
+28,2024-02-21,North,Furniture,980.14,540.72,2
+29,2024-01-11,East,Office Supplies,949.28,325.77,3
+30,2024-03-15,South,Furniture,1539.87,471.92,3
+31,2024-03-06,East,Furniture,1822.71,432.66,1
+32,2024-01-07,West,Office Supplies,127.2,303.66,5
+33,2024-01-01,South,Furniture,103.76,509.67,6
+34,2024-03-10,West,Electronics,594.41,336.93,5
+35,2024-02-12,East,Furniture,1466.38,695.68,8
+36,2024-03-23,West,Furniture,426.4,388.11,9
+37,2024-01-26,North,Office Supplies,1508.32,413.23,7
+38,2024-03-28,North,Electronics,1488.84,365.34,2
+39,2024-03-27,West,Electronics,738.56,723.23,1
+40,2024-03-23,South,Office Supplies,390.77,365.97,8
+41,2024-01-04,South,Office Supplies,487.05,396.69,7
+42,2024-03-18,West,Office Supplies,1907.98,104.22,4
+43,2024-03-05,East,Furniture,1536.65,87.88,3
+44,2024-03-01,East,Furniture,1163.62,351.4,2
+45,2024-01-27,East,Furniture,862.56,459.85,2
+46,2024-01-20,West,Office Supplies,884.77,306.0,4
+47,2024-01-17,West,Electronics,1103.43,411.2,1
+48,2024-01-13,South,Office Supplies,997.25,393.71,8
+49,2024-01-27,East,Electronics,1038.88,24.16,2
+50,2024-01-16,East,Office Supplies,333.11,-33.05,3
+51,2024-02-10,North,Office Supplies,438.04,167.34,5
+52,2024-02-23,West,Electronics,490.71,705.48,2
+53,2024-02-22,East,Furniture,794.76,20.74,4
+54,2024-02-11,North,Office Supplies,1177.26,171.13,8
+55,2024-01-30,West,Furniture,1324.16,-115.6,7
+56,2024-03-05,West,Furniture,1132.23,-110.95,8
+57,2024-01-24,West,Office Supplies,659.09,429.44,6
+58,2024-01-03,East,Office Supplies,1007.36,673.71,7
+59,2024-01-27,North,Electronics,839.89,-110.26,9
+60,2024-01-27,East,Office Supplies,1781.84,685.74,2
+61,2024-03-30,West,Furniture,1854.12,-53.21,4
+62,2024-01-01,North,Office Supplies,1650.94,787.71,7
+63,2024-03-06,South,Furniture,1201.42,197.58,8
+64,2024-01-08,West,Electronics,328.44,524.85,5
+65,2024-03-27,North,Electronics,638.04,-4.7,3
+66,2024-03-16,West,Electronics,1460.62,778.64,8
+67,2024-01-15,East,Office Supplies,1177.16,668.8,2
+68,2024-02-04,North,Electronics,1487.07,687.04,6
+69,2024-01-27,East,Office Supplies,795.61,537.6,4
+70,2024-03-17,South,Furniture,707.46,641.33,2
+71,2024-03-19,South,Furniture,74.54,385.32,9
+72,2024-01-04,East,Office Supplies,1877.73,-28.6,6
+73,2024-01-16,North,Office Supplies,607.02,689.01,3
+74,2024-01-09,West,Furniture,1170.11,94.34,3
+75,2024-03-06,North,Electronics,868.49,73.06,6
+76,2024-03-17,South,Electronics,983.89,74.82,6
+77,2024-02-24,North,Electronics,718.82,-140.11,1
+78,2024-01-14,North,Electronics,523.13,11.42,7
+79,2024-02-23,South,Furniture,1874.46,542.35,8
+80,2024-03-07,West,Furniture,641.2,275.19,7
+81,2024-03-24,North,Office Supplies,1528.8,571.2,9
+82,2024-02-16,North,Office Supplies,1299.85,-22.79,8
+83,2024-03-24,North,Office Supplies,1373.06,428.01,5
+84,2024-01-30,South,Electronics,1736.26,564.9,4
+85,2024-01-28,West,Electronics,981.28,222.0,9
+86,2024-02-08,South,Furniture,332.94,207.01,3
+87,2024-02-10,West,Electronics,1187.83,361.77,1
+88,2024-02-17,South,Office Supplies,1320.26,631.83,6
+89,2024-02-05,East,Furniture,53.96,260.1,6
+90,2024-02-06,West,Electronics,1753.45,-154.47,9
